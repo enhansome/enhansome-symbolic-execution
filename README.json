@@ -21,7 +21,7 @@
                 "open_issues": 163,
                 "owner": "OCamlPro",
                 "repo": "owi",
-                "stars": 338,
+                "stars": 339,
                 "topics": [
                   "abstract-interpretation",
                   "c",
@@ -65,8 +65,8 @@
                 "id": 4726093,
                 "language": "Java",
                 "license": "LGPL-2.1",
-                "last_commit": "2026-11-30T13:27:11Z",
-                "open_issues": 349,
+                "last_commit": "2026-12-01T19:48:54Z",
+                "open_issues": 347,
                 "owner": "soot-oss",
                 "repo": "soot",
                 "stars": 3103,
@@ -95,8 +95,8 @@
                 "id": 4726093,
                 "language": "Java",
                 "license": "LGPL-2.1",
-                "last_commit": "2026-11-30T13:27:11Z",
-                "open_issues": 349,
+                "last_commit": "2026-12-01T19:48:54Z",
+                "open_issues": 347,
                 "owner": "soot-oss",
                 "repo": "soot",
                 "stars": 3103,
@@ -125,8 +125,8 @@
                 "id": 4726093,
                 "language": "Java",
                 "license": "LGPL-2.1",
-                "last_commit": "2026-11-30T13:27:11Z",
-                "open_issues": 349,
+                "last_commit": "2026-12-01T19:48:54Z",
+                "open_issues": 347,
                 "owner": "soot-oss",
                 "repo": "soot",
                 "stars": 3103,
@@ -256,7 +256,7 @@
                 "open_issues": 59,
                 "owner": "eurecom-s3",
                 "repo": "symcc",
-                "stars": 890,
+                "stars": 893,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:17:52.645Z"
@@ -277,7 +277,7 @@
                 "open_issues": 163,
                 "owner": "OCamlPro",
                 "repo": "owi",
-                "stars": 338,
+                "stars": 339,
                 "topics": [
                   "abstract-interpretation",
                   "c",
@@ -385,7 +385,7 @@
                 "open_issues": 163,
                 "owner": "OCamlPro",
                 "repo": "owi",
-                "stars": 338,
+                "stars": 339,
                 "topics": [
                   "abstract-interpretation",
                   "c",
@@ -478,11 +478,11 @@
                 "id": 101762821,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T16:31:17Z",
+                "last_commit": "2026-12-02T21:20:08Z",
                 "open_issues": 69,
                 "owner": "pschanely",
                 "repo": "CrossHair",
-                "stars": 1374,
+                "stars": 1375,
                 "topics": [
                   "concolic-execution",
                   "contracts",
@@ -541,10 +541,10 @@
                 "language": "Python",
                 "license": "GPL-2.0",
                 "last_commit": "2026-11-03T14:00:53Z",
-                "open_issues": 182,
+                "open_issues": 187,
                 "owner": "cea-sec",
                 "repo": "miasm",
-                "stars": 4030,
+                "stars": 4031,
                 "topics": [
                   "assembler",
                   "disassembler",
@@ -607,7 +607,7 @@
                 "open_issues": 44,
                 "owner": "BinaryAnalysisPlatform",
                 "repo": "bap",
-                "stars": 2262,
+                "stars": 2263,
                 "topics": [
                   "arm",
                   "bap",
@@ -695,7 +695,7 @@
                 "open_issues": 163,
                 "owner": "OCamlPro",
                 "repo": "owi",
-                "stars": 338,
+                "stars": 339,
                 "topics": [
                   "abstract-interpretation",
                   "c",
@@ -876,7 +876,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T16:43:23.640Z",
+    "last_updated": "2026-12-02T22:08:07.345Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome symbolic execution resources including essential research papers, lectures, videos, and tools.",
